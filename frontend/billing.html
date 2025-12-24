@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billing</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Billing</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</0.a></li>
+            <li><a href="products.html">Product Listing</a></li>
+            <li><a href="inventory.html">Inventory Management</a></li>
+            <li><a href="billing.html">Billing</a></li>
+            <li><a href="sales.html">Sales Summary</a></li>
+        </ul>
+    </nav>
+    <main>
+        <div class="billing-container">
+            <h2>Create a New Bill</h2>
+            <div id="product-selection">
+                <label for="product-search">Select Product:</label>
+                <select id="product-search"></select>
+                <label for="billing-quantity">Quantity:</label>
+                <input type="number" id="billing-quantity" value="1" min="1">
+                <button id="add-to-cart">Add to Cart</button>
+            </div>
+            <h3>Cart</h3>
+            <table id="cart-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+            <div id="billing-summary">
+                <strong>Total Amount: $<span id="total-amount">0.00</span></strong>
+            </div>
+            <button id="generate-invoice">Generate Invoice</button>
+        </div>
+        <div id="invoice-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-button">&times;</span>
+                <h2>Invoice</h2>
+                <div id="invoice-details"></div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 Inventory Management System</p>
+    </footer>
+    <script src="js/billing.js"></script>
+</body>
+</html>

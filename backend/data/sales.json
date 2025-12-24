@@ -1,0 +1,15 @@
+[
+    {
+        "date": "2025-12-20T08:03:42.308Z",
+        "items": [
+            {
+                "id": 1,
+                "name": "Milk",
+                "category": "Dairy",
+                "price": 2.5,
+                "quantity": 1
+            }
+        ],
+        "total": 2.5
+    }
+]

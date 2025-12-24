@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "Milk",
+        "category": "Dairy",
+        "price": 2.5,
+        "quantity": 19
+    },
+    {
+        "id": 2,
+        "name": "Bread",
+        "category": "Bakery",
+        "price": 1.5,
+        "quantity": 30
+    },
+    {
+        "id": 3,
+        "name": "Eggs",
+        "category": "Dairy",
+        "price": 3.0,
+        "quantity": 50
+    }
+]
