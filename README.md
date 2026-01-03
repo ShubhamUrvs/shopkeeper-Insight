@@ -1,6 +1,6 @@
 # Inventory Management and Billing System
 
-This is a simple web-based Inventory Management and Billing System designed for small-scale shopkeepers. It's built with Python for the backend and HTML, CSS, and JavaScript for the frontend, with no external libraries or frameworks.
+web-based Inventory Management and Billing System designed for small-scale shopkeepers. It's built with Python for the backend and HTML, CSS, and JavaScript for the frontend, with no external libraries or frameworks.
 
 ## Features
 
